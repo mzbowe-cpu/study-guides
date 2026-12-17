@@ -23,5 +23,24 @@ Each one summarizes an episode's key concepts, with a glossary, abbreviations an
 | D1-15 Finding and fixing overprivileged access | [PDF](D1-15-finding-and-fixing-overprivileged-access.pdf) |  |
 | D1-16 Ransomware-resistant backups | [PDF](D1-16-ransomware-resistant-backups-with-azure-backup.pdf) |  |
 | D1-17 Security controls as code | [PDF](D1-17-security-controls-as-code.pdf) |  |
+| D1-R Domain 1 recap and exam walkthrough | [PDF](D1-R-domain-1-recap-and-exam-walkthrough.pdf) |  |
+| **D2 Secure storage, databases, and networking** | | |
+| D2-01 Hardening a storage account | [PDF](D2-01-hardening-a-storage-account.pdf) |  |
+| D2-02 Storage firewall and network access | [PDF](D2-02-storage-firewall-rules-and-network-access.pdf) |  |
+| D2-03 Defender for Storage | [PDF](D2-03-defender-for-storage-malware-scanning-and-threat-detection.pdf) |  |
+| D2-04 Storage data access | [PDF](D2-04-storage-data-access-entra-rbac-sas-and-access-policies.pdf) |  |
+| D2-05 Azure SQL platform security | [PDF](D2-05-azure-sql-platform-security.pdf) |  |
+| D2-06 Auditing Azure SQL | [PDF](D2-06-auditing-azure-sql-database-and-managed-instance.pdf) |  |
+| D2-07 Defender for Databases | [PDF](D2-07-defender-for-databases-across-azure-database-services.pdf) |  |
+| D2-08 NSGs and ASGs | [PDF](D2-08-nsgs-and-asgs.pdf) |  |
+| D2-09 Central guardrails with Virtual Network Manager | [PDF](D2-09-central-guardrails-with-azure-virtual-network-manager.pdf) |  |
+| D2-10 Securing Azure Virtual WAN | [PDF](D2-10-securing-azure-virtual-wan.pdf) |  |
+| D2-11 VPN security | [PDF](D2-11-vpn-security-site-to-site-and-point-to-site.pdf) |  |
+| D2-12 Microsoft Entra Private Access | [PDF](D2-12-microsoft-entra-private-access-ztna-instead-of-vpn.pdf) |  |
+| D2-13 Private endpoints and DNS | [PDF](D2-13-private-endpoints-for-paas-and-dns.pdf) |  |
+| D2-14 Private Link service | [PDF](D2-14-private-link-service-exposing-your-own-service-privately.pdf) |  |
+| D2-15 Azure Firewall | [PDF](D2-15-azure-firewall-skus-policies-and-premium-features.pdf) |  |
+| D2-16 Why is this blocked? | [PDF](D2-16-why-is-this-blocked-network-watcher-security-diagnostics.pdf) |  |
+| D2-R Domain 2 recap and exam walkthrough | [PDF](D2-R-domain-2-recap-and-exam-walkthrough.pdf) |  |
 
 Independent study notes, not affiliated with or endorsed by Microsoft. Check Microsoft Learn and the official exam study guide before your exam.
