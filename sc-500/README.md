@@ -19,10 +19,10 @@ Each one summarizes an episode's key concepts, with a glossary, abbreviations an
 | D1-11 Azure Policy | [PDF](D1-11-azure-policy-built-in-and-custom-definitions.pdf) | [Watch](https://youtu.be/wVTssUxTJuY) |
 | D1-12 Standards, recommendations and compliance | [PDF](D1-12-security-standards-recommendations-and-compliance-in-defender-for-cloud.pdf) | [Watch](https://youtu.be/_zRvMENv9dU) |
 | D1-13 Resource locks and built-in roles | [PDF](D1-13-resource-locks-and-built-in-role-assignments.pdf) | [Watch](https://youtu.be/YYcpAZ6pJjo) |
-| D1-14 Custom roles: Azure vs Microsoft Entra | [PDF](D1-14-custom-roles-azure-rbac-vs-microsoft-entra.pdf) |  |
-| D1-15 Finding and fixing overprivileged access | [PDF](D1-15-finding-and-fixing-overprivileged-access.pdf) |  |
-| D1-16 Ransomware-resistant backups | [PDF](D1-16-ransomware-resistant-backups-with-azure-backup.pdf) |  |
-| D1-17 Security controls as code | [PDF](D1-17-security-controls-as-code.pdf) |  |
+| D1-14 Custom roles: Azure vs Microsoft Entra | [PDF](D1-14-custom-roles-azure-rbac-vs-microsoft-entra.pdf) | [Watch](https://youtu.be/N7wLfiK1FoA) |
+| D1-15 Finding and fixing overprivileged access | [PDF](D1-15-finding-and-fixing-overprivileged-access.pdf) | [Watch](https://youtu.be/dcUBy-l4Vy8) |
+| D1-16 Ransomware-resistant backups | [PDF](D1-16-ransomware-resistant-backups-with-azure-backup.pdf) | [Watch](https://youtu.be/fJDpNikzPcw) |
+| D1-17 Security controls as code | [PDF](D1-17-security-controls-as-code.pdf) | [Watch](https://youtu.be/6NIGW6WKcog) |
 | D1-R Domain 1 recap and exam walkthrough | [PDF](D1-R-domain-1-recap-and-exam-walkthrough.pdf) |  |
 | **D2 Secure storage, databases, and networking** | | |
 | D2-01 Hardening a storage account | [PDF](D2-01-hardening-a-storage-account.pdf) |  |
